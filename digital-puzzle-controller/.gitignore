@@ -1,0 +1,11 @@
+build/
+*.ghw
+*.cf
+.Xil/
+*.jou
+*.log
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
