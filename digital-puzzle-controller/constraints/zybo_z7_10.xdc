@@ -1,9 +1,3 @@
-## =============================================================================
-## zybo_z7_10.xdc — Digital Puzzle Controller
-## PENTING: cocokkan lagi semua pin dengan Zybo-Z7-Master.xdc resmi Digilent
-## (github.com/Digilent/digilent-xdc) sebelum generate bitstream.
-## =============================================================================
-
 ## Clock 125 MHz
 set_property -dict { PACKAGE_PIN K17 IOSTANDARD LVCMOS33 } [get_ports { clk }];
 create_clock -add -name sys_clk_pin -period 8.00 -waveform {0 4} [get_ports { clk }];
@@ -35,6 +29,6 @@ set_property -dict { PACKAGE_PIN M17 IOSTANDARD LVCMOS33 } [get_ports { led6_b }
 ##   JC pin 1  -> CLK
 ##   JC pin 2  -> DIO
 ##   JC pin 5  -> GND
-##   JC pin 6  -> VCC (3.3V)   JANGAN sambung ke 5V!
+##   JC pin 6  -> VCC (3.3V)   
 set_property -dict { PACKAGE_PIN V15 IOSTANDARD LVCMOS33 } [get_ports { tm_clk }]; # JC1
 set_property -dict { PACKAGE_PIN W15 IOSTANDARD LVCMOS33 PULLUP true } [get_ports { tm_dio }]; # JC2
